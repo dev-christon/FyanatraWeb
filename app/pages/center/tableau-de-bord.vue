@@ -30,7 +30,7 @@
           <p class="text-yellow-300 font-semibold">Accès aux leads verrouillé</p>
           <p class="text-yellow-400/70 text-sm">Effectuez un paiement Mvola pour accéder à vos leads.</p>
         </div>
-        <NuxtLink to="/centre/paiement" class="btn-primary text-sm py-2 px-4">Payer maintenant</NuxtLink>
+        <NuxtLink to="/center/paiement" class="btn-primary text-sm py-2 px-4">Payer maintenant</NuxtLink>
       </div>
 
       <!-- Stats -->
@@ -69,7 +69,7 @@
         <div class="card">
           <div class="flex items-center justify-between mb-5">
             <h3 class="font-display text-lg font-bold text-white">Leads récents</h3>
-            <NuxtLink to="/centre/leads" class="text-brand-400 hover:text-brand-300 text-sm font-medium transition-colors">Voir tout →</NuxtLink>
+            <NuxtLink to="/center/leads" class="text-brand-400 hover:text-brand-300 text-sm font-medium transition-colors">Voir tout →</NuxtLink>
           </div>
 
           <div v-if="!hasAccess" class="text-center py-8">
@@ -79,7 +79,7 @@
               </svg>
             </div>
             <p class="text-gray-400 text-sm">Leads verrouillés</p>
-            <NuxtLink to="/centre/paiement" class="text-brand-400 text-sm font-medium mt-1 inline-block">Débloquer →</NuxtLink>
+            <NuxtLink to="/center/paiement" class="text-brand-400 text-sm font-medium mt-1 inline-block">Débloquer →</NuxtLink>
           </div>
 
           <div v-else-if="leads.length === 0" class="text-center py-8">
@@ -104,7 +104,7 @@
         <div class="card">
           <div class="flex items-center justify-between mb-5">
             <h3 class="font-display text-lg font-bold text-white">Mes formations</h3>
-            <NuxtLink to="/centre/formations" class="text-brand-400 hover:text-brand-300 text-sm font-medium transition-colors">Gérer →</NuxtLink>
+            <NuxtLink to="/center/formations" class="text-brand-400 hover:text-brand-300 text-sm font-medium transition-colors">Gérer →</NuxtLink>
           </div>
 
           <div v-if="formations.length === 0" class="text-center py-8">
@@ -114,7 +114,7 @@
               </svg>
             </div>
             <p class="text-gray-500 text-sm mb-3">Aucune formation publiée</p>
-            <NuxtLink to="/centre/formations" class="btn-primary text-sm py-2 px-4">Ajouter une formation</NuxtLink>
+            <NuxtLink to="/center/formations" class="btn-primary text-sm py-2 px-4">Ajouter une formation</NuxtLink>
           </div>
 
           <div v-else class="space-y-3">

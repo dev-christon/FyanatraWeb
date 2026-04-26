@@ -17,11 +17,11 @@ export default defineNuxtRouteMiddleware(async (to) => {
   // Admin routes
   if (to.path.startsWith('/admin')) {
     if (!isAuthenticated) return navigateTo('/connexion')
-    if (role !== 'admin') return navigateTo('/centre/tableau-de-bord')
+    if (role !== 'admin') return navigateTo('/center/tableau-de-bord')
   }
 
   // Center routes
-  if (to.path.startsWith('/centre')) {
+  if (to.path.startsWith('/center')) {
     if (!isAuthenticated) return navigateTo('/connexion')
     if (role !== 'center') return navigateTo('/admin/tableau-de-bord')
   }
