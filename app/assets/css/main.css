@@ -13,7 +13,7 @@
 
   body {
     @apply font-sans text-gray-900 antialiased;
-    background: #0a0f0d;
+    background: #f1f2f6;
   }
 }
 
@@ -111,16 +111,16 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #111a15;
+  background: #e5e7ef;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #253328;
+  background: #b8bed0;
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #22c55e;
+  background: #5f38ca;
 }
 
 /* Animations */
@@ -133,7 +133,7 @@
 
 /* Gradient text */
 .gradient-text {
-  background: linear-gradient(135deg, #4ade82, #22c55e, #86efb0);
+  background: linear-gradient(135deg, #5f38ca, #8f63ef, #ff6a3d);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

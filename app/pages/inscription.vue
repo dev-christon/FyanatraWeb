@@ -121,7 +121,7 @@ const handleRegister = async () => {
       whatsapp: form.whatsapp,
       description: form.description,
     })
-    await navigateTo('/centre/tableau-de-bord')
+    await navigateTo('/center/tableau-de-bord')
   } catch (e) {
     const msgs = {
       'auth/email-already-in-use': 'Cet email est déjà utilisé.',

@@ -82,7 +82,7 @@ const handleLogin = async () => {
     if (userRole.value === 'admin') {
       await navigateTo('/admin/tableau-de-bord')
     } else {
-      await navigateTo('/centre/tableau-de-bord')
+      await navigateTo('/center/tableau-de-bord')
     }
   } catch (e) {
     const msgs = {
